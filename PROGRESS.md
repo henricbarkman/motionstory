@@ -14,6 +14,11 @@
 - Beslutet väljer KÄRNAN, det stryker inget. Alla mekaniker i `stories/glimt/mekaniker.md` (stanna för ja, frys, knack och surr, vägvalet, kassen, ljus och regn m.fl.) finns kvar som variation. Kassen är redan halva uppdragsmekaniken.
 - Spel eller berättelse: en berättelse där kroppen är handkontrollen.
 
+## 2026-11-26
+- Henric: hela Splice-biblioteket (2 770 ljud, katalogen `data/musik/samplekatalog.json` i generalassistant) finns nu; leta kandidater till episod 2:s loggade ljud, bädd och riser (valfria, HELD ska bli bädden), och atmosfärer per scen i episod 1 märkta lager under HELD eller fristående.
+- Demi (jobb j-20261126-124405-7be79c): **provsida** i generalassistant `data/uploads/weavers-ljudprov/` (bara Henric, Splice-filerna ligger bara där), 46 kandidater, ingen favorit. Urval och mätdata i `~/.cache/demi-scratch/weavers-ljud/` (`val.json`, `bygg.py` bygger om sidan). Biblioteket saknar nysningar och boksidor helt, och har ingen riktig dörr; skiftnyckeln har en rörslinga (Metal Structures). Nynnandet ska enligt manus vara HELD:s melodi, vilket inget prov är. Atmosfärernas märkning bygger på tonartsmätning mot The Code (a-moll eller d-moll, 144 bpm). Inget inbyggt i appen.
+- → Nästa: Henric väljer på sidan; sedan in i den privata kopians `ljud.json` (aldrig i repot). Nysningar, sidor och dörr: ElevenLabs via `render_side.py` om han säger ja.
+
 ## 2026-11-02
 - Henric (svar på kortet i Till dig, 1/11): **tagning A på alla sexton** (också 9-16). Där `quietly` gav viskning: "Det var inte bra." Gör om utan taggen, samma torra ton, full röst, kolla med lyssnarna, lägg in utan att fråga. Regeln in i världsboken och granskningen.
 - Demi (jobb j-20261101-224953-a124e7, v61): **Vegas sexton repliker inne.**
